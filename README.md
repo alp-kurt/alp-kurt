@@ -1,6 +1,6 @@
 # Alp Kurt
 
-> Software Developer & Technical Designer | TypeScript, React, Firebase, Unity, C# | AI Workflows, Cloud, Live Ops
+> Software Developer & Technical Designer | TypeScript, React, Node, Firebase, GCP, Unity, C# | AI Workflows, Cloud, Live Ops
 
 <p align="center">
   <a href="https://alpkurt.com">
